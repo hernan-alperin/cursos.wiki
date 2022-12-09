@@ -6,6 +6,7 @@
 | neptu    | r    | r    |       |
 | liti     |      | r    |       |
 | fabi     |      | r    |       |
+| fer      |      | r    |       |
 | vero     | r    | r    |       |
 | manu     | r    | r    |       |
 | her      | r    | r    |       |
