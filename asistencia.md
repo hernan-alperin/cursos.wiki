@@ -1,5 +1,6 @@
 # Planilla de asistencia a la [sala virual](https://meet.jit.si/TallerQGIS-PSQLPostGIS)
 
+*r* remoto, *p* presencial
 
 | quién    | ma 6 | mi 7 | lu 12 |
 |----------|------|------|-------|
