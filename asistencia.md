@@ -1,8 +1,12 @@
-| quién    | 6/12 | 7/12 |
-|----------|------|------|
-| neptu    | r    | r    |
-| liti     |      | r    |
-| fabi     |      | r    |
-| vero     | r    | r    |
-| manu     | r    | r    |
-| her      | r    | r    |
+# Planilla de asistencia a la [sala virual](https://meet.jit.si/TallerQGIS-PSQLPostGIS)
+
+
+| quién    | ma 6 | mi 7 | lu 12 |
+|----------|------|------|-------|
+| neptu    | r    | r    |       |
+| liti     |      | r    |       |
+| fabi     |      | r    |       |
+| vero     | r    | r    |       |
+| manu     | r    | r    |       |
+| her      | r    | r    |       |
+
