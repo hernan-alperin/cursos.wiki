@@ -15,24 +15,24 @@ QGIS
 -Probamos conectar a una BBDD
 (datos conexión BBDD curso)
 métodos  (consola o interfaz gráfica)
-- Modificar estructuras y datos 
-Creación de una tabla y definición de su estructura
-	CREATE TABLE vacia ();
-Modificar tabla:
-Agregando campo
-	ALTER TABLE vacia ADD COLUMN valor_entero integer;
-Renombrando tabla
-	ALTER TABLE vacia RENAME TO ya_con_un_campo;
-Consulta para mostrar todo el contenido de una tabla
-	SELECT * FROM ya_con_un_campo;
-Consulta seleccion condicional
-	SELECT * FROM localidades WHERE id=255;
-	SELECT * FROM localidades WHERE nombre like %uen%;	
-Comandos para actualizar
-	UPDATE no_vacia set nombre_de_campo = valor; 
-Otra forma de hacer lo mismo 
-	CREATE TABLE no_vacia (un_campo text, nombre varchar(50), superficie float);
-Importar y exportar consultas
+### Modificar estructuras y datos 
+#### Creación de una tabla y definición de su estructura
+	- CREATE TABLE vacia ();
+#### Modificar tabla:
+###Agregando campo
+	- ALTER TABLE vacia ADD COLUMN valor_entero integer;
+####Renombrando tabla
+	- ALTER TABLE vacia RENAME TO ya_con_un_campo;
+####Consulta para mostrar todo el contenido de una tabla
+	- SELECT * FROM ya_con_un_campo;
+#### Consulta seleccion condicional
+	- SELECT * FROM localidades WHERE id=255;
+	- SELECT * FROM localidades WHERE nombre like %uen%;	
+#### para actualizar
+	- UPDATE no_vacia set nombre_de_campo = valor; 
+####Otra forma de hacer lo mismo (crear tabla)
+	- CREATE TABLE no_vacia (un_campo text, nombre varchar(50), superficie float);
+#### Importar y exportar 
 
 
 ## clase 2
