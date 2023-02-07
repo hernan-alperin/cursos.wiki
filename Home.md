@@ -11,6 +11,11 @@ git ([github.com](https://github.com/hernan-alperin/cursos/wiki), [gitlab.indec.
 QGIS
 - Lenguajes. Léxico y Sintaxis. Markdown, SQL
 - Tipos de datos. Tablas. Campos y Registros. Expresiones
+#### Ejemplos y ejercicios 
+-Probamos conectar a una BBDD
+https://gitlab.indec.gob.ar/proyecto-mandarina/mandarina/wikis/home
+métodos  (consola o interfaz gráfica)
+
 
 ## clase 2
 
