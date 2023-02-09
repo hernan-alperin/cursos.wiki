@@ -30,6 +30,23 @@ Ej: `true` o `false`
  
 Para todos los tipos de datos hay una constante que es NULL, que representa el desconocimiento del dato.
 
+# Ejemplos de expresiones:
+
+select substr('PPDDDFFRR',1,2);
+select substr('540700103',3,3);
+
+¿qué está pasando acá?
+select substr('PPDDDFFRR',-1,4);
+select substr('PPDDDFFRR',0,4);
+
+select '54' || '070' || '01' || '03';
+
+select substr('540700103',3,3) = '070';
+select null;
+
+
+
+
 # Creación de una tabla y definición de su estructura
 
 ~~~
