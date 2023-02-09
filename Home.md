@@ -15,24 +15,7 @@ QGIS
 -Probamos conectar a una BBDD
 (datos conexión BBDD curso)
 métodos  (consola o interfaz gráfica)
-### Modificar estructuras y datos 
-#### Creación de una tabla y definición de su estructura
-	- CREATE TABLE vacia ();
-#### Modificar tabla agregar campo
-	- ALTER TABLE vacia ADD COLUMN valor_entero integer;
-#### Renombrando tabla
-	- ALTER TABLE vacia RENAME TO ya_con_un_campo;
-#### Consulta para mostrar todo el contenido de una tabla
-	- SELECT * FROM ya_con_un_campo;
-#### Consulta seleccion condicional
-	- SELECT * FROM localidades WHERE id=255;
-	- SELECT * FROM localidades WHERE nombre like %uen%;	
-#### para actualizar
-	- UPDATE no_vacia set nombre_de_campo = valor; 
-#### Otra forma de hacer lo mismo (crear tabla)
-	- CREATE TABLE no_vacia (un_campo text, nombre varchar(50), superficie float);
-#### Importar y exportar 
-
+ 
 
 ## clase 2
 
@@ -43,30 +26,49 @@ métodos  (consola o interfaz gráfica)
 
 1. QUERYs.
 
-SELECT algo, SELECT algo FROM relacion. SELECT * FROM localidades
+` UPDATE no_vacia set nombre_de_campo = valor;`
 
-SELECT algo FROM relacion WHERE condicion.
+` UPDATE no_vacia set nombre_de_campo = valor;`
+
+` SELECT * FROM mombre_tabla;`	
+
+` SELECT * FROM public.localidades WHERE id=255;`
+
+` SELECT * FROM localidades WHERE nombre like '%uen%';`
+
+` UPDATE no_vacia set nombre_de_campo = valor;`
+
+SELECT algo, SELECT algo FROM relacion. SELECT * FROM localidades
 
 SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY algo ORDER BY algo.
 
-1. JOINs
+2. JOINs
 
 3. UNIONs
 
 ## clase 3
-
 - se continúan y aclaran los tópicos de la clase anterior.
 - Expresion CASE WHEN esto THEN eso (otros) ELSE aquello END.
 - Syntaxis WITH tabla_temporal as (SELECT ...) (, ...)
-
+#### para actualizar
+	- UPDATE no_vacia set nombre_de_campo = valor; 
+#### Otra forma de hacer lo mismo (crear tabla)
+	- CREATE TABLE no_vacia (un_campo text, nombre varchar(50), superficie float);
+#### Importar y exportar 
+### Modificar estructuras y datos 
+#### Creación de una tabla y definición de su estructura
+	- CREATE TABLE vacia ();
+#### Renombrando tabla
+	- ALTER TABLE vacia RENAME TO ya_con_un_campo;
+#### Modificar tabla agregar campo
+	- ALTER TABLE vacia ADD COLUMN valor_entero integer;
+#### Agregar nuevo registro
+     - INSERT INTO public.provincia(id, codigo, nombre, srid) VALUES (?, ?, ?, ?);
+#### Modificar valor de una campo (establecer condicion)
+     - UPDATE tabla SET campo = nuevo_valor WHERE expresion
+     - UPDATE public.provincia SET  nombre="nuevo nombre" WHERE codigo=?;
+     - DELETE FROM tabla WHERE expresion
 - CREATE algo, GRANT permisos ON algo TO alguien, DROP algo
-
-- INSERT registro INTO tabla
-
-- UPDATE tabla SET campo = nuevo_valor WHERE expresion
-
-- DELETE FROM tabla WHERE expresion
-
 - tipos de datos geográficos. proyecciones.
 - Funciones de PostGIS. st_intersects, st_intersection, st_contains, st_buffee, st_transform y otras que sean necesarias
 
