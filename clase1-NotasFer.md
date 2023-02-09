@@ -32,6 +32,7 @@ Para todos los tipos de datos hay una constante que es NULL, que representa el d
 
 # Ejemplos de expresiones:
 
+```
 select substr('PPDDDFFRR',1,2);
 select substr('540700103',3,3);
 
@@ -44,6 +45,16 @@ select '54' || '070' || '01' || '03';
 select substr('540700103',3,3) = '070';
 select null;
 
+select length('PPDDDLLLFFRRMMM');
+
+select similarity('San Martín', 'San Martín');
+select similarity('San Martín', 'San Martin');
+select similarity('San Martín', 'Gral. San Martín');
+
+SELECT ST_AsText( ST_Polygon('LINESTRING(75 29, 77 29, 77 29, 75 29)'::geometry, 4326) );
+
+
+```
 
 
 
