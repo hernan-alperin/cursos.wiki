@@ -18,7 +18,7 @@ Usando SELECT *expression*; [ver](https://www.postgresql.org/docs/current/sql-ex
 
 - Hasta Expresion CASE WHEN esto THEN eso (otros) ELSE aquello END.
 
-#### Ejemplos y ejercicios 
+#### [Ejemplos y ejercicios Clases 1 y 2](https://github.com/hernan-alperin/cursos/wiki/Clases-1-y-2-ejemplos-y-ejercicios#ejemplos-de-consultas-o-querys)
 -Probamos conectar a una BBDD
 (datos conexión BBDD curso)
 métodos  (consola o interfaz gráfica)
