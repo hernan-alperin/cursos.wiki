@@ -46,6 +46,7 @@ métodos  (consola o interfaz gráfica)
 	- CREATE TABLE no_vacia (un_campo text, nombre varchar(50), superficie float);
 #### Importar y exportar 
 ### Modificar estructuras y datos 
+
 #### Creación de una tabla y definición de su estructura
 	- CREATE TABLE vacia ();
 #### Renombrando tabla
@@ -58,7 +59,8 @@ métodos  (consola o interfaz gráfica)
      - UPDATE tabla SET campo = nuevo_valor WHERE expresion
      - UPDATE public.provincia SET  nombre="nuevo nombre" WHERE codigo=?;
      - DELETE FROM tabla WHERE expresion
-- CREATE algo, GRANT permisos ON algo TO alguien, DROP algo
+
+### CREATE algo, GRANT permisos ON algo TO alguien, DROP algo
 - tipos de datos geográficos. proyecciones.
 - Funciones de PostGIS. st_intersects, st_intersection, st_contains, st_buffee, st_transform y otras que sean necesarias
 
