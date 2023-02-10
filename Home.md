@@ -2,7 +2,7 @@
 
 clases semanales de 2h, 2 bloques de to minutos, más horas de consulta con cada grupo por fuera del horario de clases
 
-## clase 1
+## clase 1 
 
 - Presentaciones. Formación de grupos. Metodología híbrida.
 - Entorno de trabajo. 
@@ -10,7 +10,14 @@ jitsi,
 git ([github.com](https://github.com/hernan-alperin/cursos/wiki), [gitlab.indec.gob.ar](http://gitlab.indec.gob.ar/)), 
 QGIS
 - Lenguajes. Léxico y Sintaxis. Markdown, SQL
-- Tipos de datos. Tablas. Campos y Registros. Expresiones
+- Tipos de datos. Tablas. Campos y Registros. 
+
+### Expresiones
+
+Usando SELECT *expression*; [ver](https://www.postgresql.org/docs/current/sql-expressions.html)
+
+- Hasta Expresion CASE WHEN esto THEN eso (otros) ELSE aquello END.
+
 #### Ejemplos y ejercicios 
 -Probamos conectar a una BBDD
 (datos conexión BBDD curso)
@@ -32,7 +39,6 @@ métodos  (consola o interfaz gráfica)
 
 ## clase 3
 - se continúan y aclaran los tópicos de la clase anterior.
-- Expresion CASE WHEN esto THEN eso (otros) ELSE aquello END.
 - Syntaxis WITH tabla_temporal as (SELECT ...) (, ...)
 #### para actualizar
 	- UPDATE no_vacia set nombre_de_campo = valor; 
