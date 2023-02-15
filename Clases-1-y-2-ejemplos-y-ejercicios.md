@@ -37,7 +37,7 @@ SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY 
 
 ## ejemplo como conectar  a la base del curso con PSQL. 
  
-psql -U edblanco -h 10.70.80.89 geoestadistica_curso4
+psql -U usuario -h 10.70.80.89 geoestadistica_curso4
 
 ## tarea. 
 
