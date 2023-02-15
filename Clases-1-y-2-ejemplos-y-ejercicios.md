@@ -5,7 +5,7 @@
 select * from nombre_tabla;
 ~~~
 
-~~~
+~~~SQL
 SELECT * FROM mombre_tabla;	
 ~~~
 
