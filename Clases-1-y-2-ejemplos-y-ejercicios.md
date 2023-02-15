@@ -6,9 +6,9 @@ select * from nombre_tabla;
 
 SELECT * FROM mombre_tabla;	
 
-SELECT * FROM public.localidades WHERE id=255;
+SELECT * FROM public.localidades WHERE id = 255;
 
-SELECT * FROM localidades WHERE nombre like '%uen%';
+SELECT * FROM localidades WHERE nombre ilike '%uen%';
 ```
 
 UPDATE no_vacia set nombre_de_campo = valor;
