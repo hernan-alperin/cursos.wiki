@@ -1,25 +1,42 @@
 
 # Ejemplos de consultas o querys
 
-~~~
+```sql
 select * from nombre_tabla;
-~~~
 
-~~~SQL
 SELECT * FROM mombre_tabla;	
-~~~
 
-~~~
 SELECT * FROM public.localidades WHERE id=255;
-~~~
 
-~~~
 SELECT * FROM localidades WHERE nombre like '%uen%';
-~~~
+```
 
-~~~
 UPDATE no_vacia set nombre_de_campo = valor;
-~~~
+# Título
+
+## Subítulo
+
+### Subsubtítulo
+
+Este es un ejemplo de texto que da entrada a una lista genérica de elementos:
+
+- Elemento 1
+
+- Elemento 2
+
+- Elemento 3
+
+Este es un ejemplo de texto que da entrada a una lista numerada:
+
+1. Elemento 1
+
+1. Elemento 2
+
+1. Elemento 3
+
+Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de una manera muy sencilla.  
+Y también ***cursiva en negritas***.
+
 
 ~~~
 UPDATE nombre_tabla set nombre_de_campo = valor;
