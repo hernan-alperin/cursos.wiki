@@ -38,17 +38,15 @@ Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de un
 Y también ***cursiva en negritas***.
 
 
-~~~
+```sql
+--esto es comentario
 UPDATE nombre_tabla set nombre_de_campo = valor;
-~~~
+--modifiar valor en tabla 
 
-~~~
 SELECT algo, SELECT algo FROM relacion. SELECT * FROM localidades
-~~~
 
-~~~
 SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY algo ORDER BY algo
-~~~
+```
 
 [Ejemplo en la vida real](https://gitlab.indec.gob.ar/proyecto-mandarina/mandarina/issues/506#note_32666)
 
