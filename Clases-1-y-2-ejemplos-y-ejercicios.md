@@ -50,6 +50,8 @@ jitsi, git (gitlab.indec.gob.ar), QGIS
 
 # Markdown 
 
+Se escribe así:
+
 ~~~
 # Título
 
@@ -77,6 +79,36 @@ Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de un
 Y también ***cursiva en negritas***.
 
 ~~~
+
+Y se ve así:
+
+# Título
+
+## Subítulo
+
+### Subsubtítulo
+
+Este es un ejemplo de texto que da entrada a una lista genérica de elementos:
+
+- Elemento 1
+
+- Elemento 2
+
+- Elemento 3
+
+Este es un ejemplo de texto que da entrada a una lista numerada:
+
+1. Elemento 1
+
+1. Elemento 2
+
+1. Elemento 3
+
+Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de una manera muy sencilla.  
+Y también ***cursiva en negritas***.
+
+
+
 
 [* Más en Markdown.es](https://markdown.es/sintaxis-markdown/) 
 
