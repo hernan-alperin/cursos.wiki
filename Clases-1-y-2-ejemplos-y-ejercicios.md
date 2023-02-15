@@ -35,9 +35,9 @@ SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY 
 [Ésto sí, es en la vida real](https://github.com/hernan-alperin/cursos/wiki/clase1-NotasFer#ejemplos-de-expresiones)
 
 
-## casos de ejemplo. 
+## ejemplo como conectar  a la base del curso con PSQL. 
  
-## ejercicios.
+psql -U edblanco -h 10.70.80.89 geoestadistica_curso4
 
 ## tarea. 
 
