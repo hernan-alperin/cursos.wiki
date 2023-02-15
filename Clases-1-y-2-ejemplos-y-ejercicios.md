@@ -76,7 +76,8 @@ Este es un ejemplo de texto que da entrada a una lista numerada:
 1. Elemento 3
 
 Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de una manera muy sencilla.  
-Y también ***cursiva en negritas***.
+Y también ***cursiva en negritas***. Note que hay 2 espacios antes del salto de linea en la linea anterior. 
+Ésto es para forzar un salto de línea que sino será ignorado al procesar el markdown
 
 ~~~
 
