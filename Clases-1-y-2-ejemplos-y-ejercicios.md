@@ -1,6 +1,8 @@
 
 # Ejemplos de consultas o querys
 
+[Ejemplo en la vida real](https://gitlab.indec.gob.ar/proyecto-mandarina/mandarina/issues/506#note_32666)
+
 ```sql
 select * from nombre_tabla;
 
@@ -24,7 +26,11 @@ SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY 
 ```
 [Ejemplo de Select algo](https://github.com/hernan-alperin/cursos/wiki/clase-ma-2022-12-06#select-algo)
 
-[Ejemplo en la vida real](https://gitlab.indec.gob.ar/proyecto-mandarina/mandarina/issues/506#note_32666)
+[Ejemplo de select algo from relacion](https://github.com/hernan-alperin/cursos/wiki/clase-ma-2022-12-06#select-algo-from-relacion) 
+
+[Ejemplo select algo from relación where condición](https://github.com/hernan-alperin/cursos/wiki/clase-ma-2022-12-06#select-algo-from-relacion-where-condicion)
+
+[Ejemplo de SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY algo HAVING condicion_de_agregacion ORDER BY algo](https://github.com/hernan-alperin/cursos/wiki/clase-ma-2022-12-06#select-algo-funcion_de_agregacionalgo-from-relacion-where-condicion-group-by-algo-having-condicion_de_agregacion-order-by-algo)
 
 [Ésto sí, es en la vida real](https://github.com/hernan-alperin/cursos/wiki/clase1-NotasFer#ejemplos-de-expresiones)
 
