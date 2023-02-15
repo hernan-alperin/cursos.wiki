@@ -9,44 +9,20 @@ SELECT * FROM mombre_tabla;
 SELECT * FROM public.localidades WHERE id = 255;
 
 SELECT * FROM localidades WHERE nombre ilike '%uen%';
-```
 
 UPDATE no_vacia set nombre_de_campo = valor;
-# Título
 
-## Subítulo
-
-### Subsubtítulo
-
-Este es un ejemplo de texto que da entrada a una lista genérica de elementos:
-
-- Elemento 1
-
-- Elemento 2
-
-- Elemento 3
-
-Este es un ejemplo de texto que da entrada a una lista numerada:
-
-1. Elemento 1
-
-1. Elemento 2
-
-1. Elemento 3
-
-Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de una manera muy sencilla.  
-Y también ***cursiva en negritas***.
-
-
-```sql
 --esto es comentario
+
 UPDATE nombre_tabla set nombre_de_campo = valor;
+
 --modifiar valor en tabla 
 
 SELECT algo, SELECT algo FROM relacion. SELECT * FROM localidades
 
 SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY algo ORDER BY algo
 ```
+[Ejemplo de Select algo](https://github.com/hernan-alperin/cursos/wiki/clase-ma-2022-12-06#select-algo)
 
 [Ejemplo en la vida real](https://gitlab.indec.gob.ar/proyecto-mandarina/mandarina/issues/506#note_32666)
 
