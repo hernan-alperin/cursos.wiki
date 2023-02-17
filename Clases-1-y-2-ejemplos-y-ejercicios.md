@@ -55,7 +55,8 @@ que se encuentra en ip `10.70.80.89`
 extraído de [Modulo1-Taller-QGIS.docx creado por @vheredia](https://github.com/hernan-alperin/cursos/files/10755980/Modulo1-Taller-QGIS.docx)
 
 En primer lugar se debe tener sesion iniciada VPN con usuario INDEC asignado oportunamente
-(imagen FortiClient)
+![image](https://user-images.githubusercontent.com/49166171/219780182-5e47a207-8588-4292-9c3c-b96d75be91fa.png)
+
 
 1. Desde la herramienta QGIS, verificar que la Barra de Herramientas “**Administrar capas**” está cargada por defecto, si no lo estuviera la cargamos desde el Menú “**Ver**” en la parte superior del ámbito de trabajo, seleccionar del listado desplegable  ”**Barra de herramientas**”, y verificamos que este tildada la casilla de verificación de **administrar capas**  
 
@@ -88,13 +89,19 @@ Se completarán los datos de usuario y contraseña sin tildar las casillas de ve
 
 
 4. Si la conexión fue exitosa nos aparecerá un mensaje con la frase que muestra la siguiente imagen.
-
+![image](https://user-images.githubusercontent.com/49166171/219776940-54c5fa0b-950d-40cf-a15c-76bce24ee8dd.png)
 
 5. Vamos a verificar a continuación que la Barra de Herramientas “**Base de Datos**” está cargada, si no estuviera recuerde que desde el Menú “**Ver**” en la parte superior del ámbito de trabajo, “**Barras de herramientas**” se puede seleccionar del listado desplegable ”**Base de Datos**”.
-![Uploading image.png…]()
 
+![image](https://user-images.githubusercontent.com/49166171/219777092-674de1f7-6f37-40e8-827e-f6b70132fe72.png)
 
+6. En Qgis el icono que representa la herramienta de  Base de Datos, se muestra como la imagen siguiente.
+![image](https://user-images.githubusercontent.com/49166171/219777393-39c3fb65-333f-4bca-8846-3de2bd4e5ced.png)
 
+7. Haciendo doble clic sobre el icono, se desplegará una ventana emergente como muestra la imagen a continuación, donde podemos visualizar todos los esquemas creados para el Censo2022, y dentro de cada uno de ellos sus respectivas tablas y vistas.
+![image](https://user-images.githubusercontent.com/49166171/219778134-92ce2eeb-251f-449d-90c1-00cd0dfa4914.png)
+
+8. en adelante, visualización 
 
 ## tarea. 
 
