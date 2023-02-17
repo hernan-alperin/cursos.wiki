@@ -52,6 +52,7 @@ que se encuentra en ip `10.70.80.89`
 
 
 ## Guía paso a paso para la conexión desde Qgis a la Base de Datos Espacial del Censo (BD).
+extraído de [Modulo1-Taller-QGIS.docx creado por @vheredia](https://github.com/hernan-alperin/cursos/files/10755980/Modulo1-Taller-QGIS.docx)
 
 En primer lugar se debe tener sesion iniciada VPN con usuario INDEC asignado oportunamente
 (imagen FortiClient)
@@ -75,7 +76,26 @@ En la ventana emergente seleccionar la opción “**Nueva**”,  para crear la n
 ![image](https://user-images.githubusercontent.com/49166171/219767550-70cc7bd5-90bf-469f-82ca-e52f160c6632.png) 
 ![image](https://user-images.githubusercontent.com/49166171/219767597-9bca9e96-9729-4169-abf4-027f9953048d.png)
 
-4. 
+ - **Nombre**: Establecemos un nombre que defina a la conexión, el usuario lo define.
+ - **Servicio**: Lo dejaremos en blanco. El parámetro Servicio permite especificar un archivo de conexión, que contiene los parámetros necesarios para acceder a una determinada base de datos. Si emplearemos este archivo podríamos omitir la entrada de puerto, usuario o contraseña, en esta ocasión lo dejamos en blanco.
+ - **Anfitrion**: el nombre del servidor o el número IP, para nuestra conexión el número es **172.26.68.222**
+ - **Puerto**: **5432**.
+ - **Base de datos**: Nombre de la base de datos donde tenemos las capas que queremos añadir a QGIS, para nuestra conexión el nombre de la BD es **PRODSEG**.
+
+En el apartado Autenticación debemos, vamos a la pestaña **Básica** donde es necesario introducir el nombre de usuario y contraseña, los mismo corresponden a los datos de ingreso de al correo INDEC, el mismo de acceso a la VPN.
+Se completarán los datos de usuario y contraseña sin tildar las casillas de verificación y luego se verificará la conexión, haciendo clic en el botón “**Probar conexión**”
+**Aclaración importante a tener muy en cuenta!!!! No se guardará el nombre de usuario ni la clave de acceso.**
+
+
+4. Si la conexión fue exitosa nos aparecerá un mensaje con la frase que muestra la siguiente imagen.
+
+
+5. Vamos a verificar a continuación que la Barra de Herramientas “**Base de Datos**” está cargada, si no estuviera recuerde que desde el Menú “**Ver**” en la parte superior del ámbito de trabajo, “**Barras de herramientas**” se puede seleccionar del listado desplegable ”**Base de Datos**”.
+![Uploading image.png…]()
+
+
+
+
 ## tarea. 
 
 jitsi, git (gitlab.indec.gob.ar), QGIS
