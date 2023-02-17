@@ -35,7 +35,7 @@ SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY 
 [Ésto sí, es en la vida real](https://github.com/hernan-alperin/cursos/wiki/clase1-NotasFer#ejemplos-de-expresiones)
 
 
-## ejemplo como conectar a la base del curso con PSQL. 
+## Ejemplo como conectar a la base del curso con PSQL. 
  
 ```
 psql -U edblanco -h 10.70.80.89 geoestadistica_curso4
@@ -46,7 +46,7 @@ pide al sistema (en una consola o terminal)
 conectarse
 a la DB `geoestadistica_curso4`
 servido por el DB server (anfitrión)
-que se encuentra en ip 10.70.80.89
+que se encuentra en ip `10.70.80.89`
 
 
 
