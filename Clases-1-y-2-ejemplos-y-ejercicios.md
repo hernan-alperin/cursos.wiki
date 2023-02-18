@@ -57,19 +57,19 @@ que se encuentra en el ip `10.70.80.89`
 
 
 ## Guía paso a paso 
-### para la conectarse desde QGIS a la Base de Datos Espacial del Censo
+### para conectar desde QGIS a la Base de Datos Espacial del Censo
 
 extraído de [Modulo1-Taller-QGIS.docx creado por @vheredia](https://github.com/hernan-alperin/cursos/files/10755980/Modulo1-Taller-QGIS.docx)
 
-En primer lugar se debe tener sesion iniciada VPN con usuario INDEC asignado. 
-El usuario es el del Active Directory, 
-el mismo que el de su mail de indec y de las estaciones de trabajo presenciales,
+En primer lugar se debe tener iniciada sesión VPN con usuario INDEC del Active Directory.
+Este es el mismo que el de su mail de indec y de las estaciones de trabajo presenciales,
 con la misma contraseña.
 
 ![image](https://user-images.githubusercontent.com/49166171/219780182-5e47a207-8588-4292-9c3c-b96d75be91fa.png)
 
 1. Desde la herramienta QGIS, 
-verificar que la Barra de Herramientas “**Administrar capas**” esté cargada por defecto.
+verificamos que la Barra de Herramientas “**Administrar capas**” esté cargada por defecto.
+
 Si no lo estuviera, 
 la cargamos desde el Menú “**Ver**” en la parte superior del ámbito de trabajo. 
 Seleccionar del listado desplegable  ”**Barra de herramientas**”, 
@@ -84,46 +84,90 @@ y verificar que este tildada la casilla de verificación de **administrar capas*
 
 
 2. Vamos a crear la conexión a la BD de nuestro servidor de producción.
-Identificar el icono “**Añadir capas PostGis**” (_Elefante_), hacer click sobre el icono, seleccionar “**añadir capas PostGis**” (_esta opción nos permite crear una nueva conexión a una BD_)
-En la ventana emergente seleccionar la opción “**Nueva**”,  para crear la nueva conexión.
+
+Identificar el icono “**Añadir capas PostGis**” (_Elefante_), y 
+hacer click sobre él.
+Seleccionar “**añadir capas PostGis**” 
+(_esta opción nos permite crear una nueva conexión a una BD_).
+En la ventana emergente, 
+seleccionar la opción “**Nueva**” 
+para crear la nueva conexión.
 
 ![image](https://user-images.githubusercontent.com/49166171/219766818-ba4798ed-fb00-45d8-8023-66868c485c66.png) 
+
 ![image](https://user-images.githubusercontent.com/49166171/219766857-e1e15fe6-20c8-4324-bd7a-b0c96ae8d6fe.png)
 
-3. En el siguiente paso vamos a definir los parámetros solicitados en la ventana emergente, es muy importante saber que cada palabra deberá estar escrita respetando Mayúsculas y Minúsculas.
+3. En el siguiente paso vamos a definir los parámetros solicitados en la ventana emergente.
+
+Es muy importante saber que cada palabra 
+deberá estar escrita respetando Mayúsculas y minúsculas.
 
 ![image](https://user-images.githubusercontent.com/49166171/219767550-70cc7bd5-90bf-469f-82ca-e52f160c6632.png) 
+
+
 ![image](https://user-images.githubusercontent.com/49166171/219767597-9bca9e96-9729-4169-abf4-027f9953048d.png)
 
- - **Nombre**: Establecemos un nombre que defina a la conexión, el usuario lo define.
- - **Servicio**: Lo dejaremos en blanco. El parámetro Servicio permite especificar un archivo de conexión, que contiene los parámetros necesarios para acceder a una determinada base de datos. Si emplearemos este archivo podríamos omitir la entrada de puerto, usuario o contraseña, en esta ocasión lo dejamos en blanco.
- - **Anfitrion**: el nombre del servidor o el número IP, para nuestra conexión el número es **172.26.68.222**
+ - **Nombre**: Establecemos un nombre que defina o describa la conexión, 
+es de libre elección del usuario.
+ - **Servicio**: Lo dejaremos en blanco. 
+El parámetro Servicio permite especificar un archivo de conexión, 
+que contiene los parámetros necesarios para acceder a una determinada base de datos. 
+Si emplearemos este archivo podríamos omitir la entrada de puerto, usuario o contraseña.
+En esta ocasión lo dejamos en blanco.
+ - **Anfitrion**: el nombre del servidor o el número IP. 
+Para nuestra conexión el número es **172.26.68.222**
  - **Puerto**: **5432**.
- - **Base de datos**: Nombre de la base de datos donde tenemos las capas que queremos añadir a QGIS, para nuestra conexión el nombre de la BD es **PRODSEG**.
+ - **Base de datos**: Nombre de la base de datos donde tenemos las capas 
+que queremos añadir a QGIS. 
+Para nuestra conexión el nombre de la BD es **PRODSEG**.
 
-En el apartado Autenticación debemos, vamos a la pestaña **Básica** donde es necesario introducir el nombre de usuario y contraseña, los mismo corresponden a los datos de ingreso de al correo INDEC, el mismo de acceso a la VPN.
-Se completarán los datos de usuario y contraseña sin tildar las casillas de verificación y luego se verificará la conexión, haciendo clic en el botón “**Probar conexión**”
-**Aclaración importante a tener muy en cuenta!!!! No se guardará el nombre de usuario ni la clave de acceso.**
+En el apartado Autenticación debemos, vamos a la pestaña **Básica** 
+donde es necesario introducir el nombre de usuario y contraseña. 
+Los mismos corresponden a los datos de ingreso de al correo INDEC, el mismo de acceso a la VPN.
 
+Se completarán los datos de usuario y contraseña sin tildar las casillas de verificación y 
+luego se verificará la conexión, haciendo clic en el botón “**Probar conexión**”.
+
+**Aclaración importante a tener muy en cuenta!!!! 
+No se guardará el nombre de usuario ni la clave de acceso.**
 
 4. Si la conexión fue exitosa nos aparecerá un mensaje con la frase que muestra la siguiente imagen.
 ![image](https://user-images.githubusercontent.com/49166171/219776940-54c5fa0b-950d-40cf-a15c-76bce24ee8dd.png)
 
-5. Vamos a verificar a continuación que la Barra de Herramientas “**Base de Datos**” está cargada, si no estuviera recuerde que desde el Menú “**Ver**” en la parte superior del ámbito de trabajo, “**Barras de herramientas**” se puede seleccionar del listado desplegable ”**Base de Datos**”.
+5. Vamos a verificar a continuación que la Barra de Herramientas “**Base de Datos**” está cargada. 
+Si no estuviera recuerde que desde el Menú “**Ver**” en la parte superior del ámbito de trabajo, 
+“**Barras de herramientas**” se puede seleccionar del listado desplegable ”**Base de Datos**”.
 
 ![image](https://user-images.githubusercontent.com/49166171/219777092-674de1f7-6f37-40e8-827e-f6b70132fe72.png)
 
-6. En Qgis el icono que representa la herramienta de  Base de Datos, se muestra como la imagen siguiente.
+6. En QGIS, el icono que representa la herramienta de Base de Datos se muestra como la imagen siguiente.
 ![image](https://user-images.githubusercontent.com/49166171/219777393-39c3fb65-333f-4bca-8846-3de2bd4e5ced.png)
 
-7. Haciendo doble clic sobre el icono, se desplegará una ventana emergente como muestra la imagen a continuación, donde podemos visualizar todos los esquemas creados para el Censo2022, y dentro de cada uno de ellos sus respectivas tablas y vistas.
+7. Haciendo doble clic sobre el icono, se desplegará una ventana emergente 
+como muestra la imagen a continuación, donde podemos visualizar 
+todos los esquemas creados para el Censo2022, y 
+dentro de cada uno de ellos sus respectivas tablas y vistas.
+
 ![image](https://user-images.githubusercontent.com/49166171/219778134-92ce2eeb-251f-449d-90c1-00cd0dfa4914.png)
 
 8. en adelante, visualización 
 
-## tarea. 
+## Tarea. 
 
-jitsi, git (gitlab.indec.gob.ar), QGIS
+### jitsi
+
+Graben entre 30 segundos y 2 minutos de una reunión con los miembros de su grupo
+donde muestren cómo usan las herramientas de la plataforma.
+
+### git (gitlab.indec.gob.ar) markdown
+
+Escriba un issue en el Proyecto del curso usando lo que aprendió en esta clase.
+
+### QGIS
+
+Siga el paso a paso y 
+extraiga las tablas que se formaron con la carga de la c1, la e00 y la pxrad
+de una localidad de su provincia o provincia a elección.
 
 ## Lenguajes. Léxico y Sintaxis. 
 
