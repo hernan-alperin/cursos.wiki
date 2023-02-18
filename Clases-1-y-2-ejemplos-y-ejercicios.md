@@ -59,7 +59,7 @@ que se encuentra en el ip `10.70.80.89`
 ## Guía paso a paso 
 ### para conectar desde QGIS a la Base de Datos Espacial del Censo
 
-extraído de [Modulo1-Taller-QGIS.docx creado por @vheredia](https://github.com/hernan-alperin/cursos/files/10755980/Modulo1-Taller-QGIS.docx)
+extraído de [Modulo1-Taller-QGIS.docx creado por @vheredia](https://github.com/hernan-alperin/cursos/files/10755980/Modulo1-Taller-QGIS.docx) :bulb:
 
 En primer lugar se debe tener iniciada sesión VPN con usuario INDEC del Active Directory.
 Este es el mismo que el de su mail de indec y de las estaciones de trabajo presenciales,
