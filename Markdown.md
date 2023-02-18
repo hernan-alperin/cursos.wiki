@@ -63,6 +63,7 @@ Y también ***cursiva en negritas***.
 
 
 [* Más en Markdown.es](https://markdown.es/sintaxis-markdown/) 
+[ Primeros pasos escribiendo y formateando en Github ](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
 
