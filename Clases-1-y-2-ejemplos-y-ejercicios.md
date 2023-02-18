@@ -1,29 +1,34 @@
-
 # Ejemplos de consultas o querys
 
-[Ejemplo en la vida real](https://gitlab.indec.gob.ar/proyecto-mandarina/mandarina/issues/506#note_32666)
-
 ```sql
-select * from nombre_tabla;
+SELECT * 
+FROM mombre_tabla;	
 
-SELECT * FROM mombre_tabla;	
+SELECT * 
+FROM public.localidades 
+WHERE id = 255;
 
-SELECT * FROM public.localidades WHERE id = 255;
+SELECT * 
+FROM localidades 
+WHERE 
+nombre ilike '%uen%';
 
-SELECT * FROM localidades WHERE nombre ilike '%uen%';
-
-UPDATE no_vacia set nombre_de_campo = valor;
-
---esto es comentario
+-- esto es un comentario
 
 UPDATE nombre_tabla set nombre_de_campo = valor;
 
---modifiar valor en tabla 
+-- modifica campo por valor en tabla 
 
-SELECT algo, SELECT algo FROM relacion. SELECT * FROM localidades
+SELECT cosas, funcion_de_agregacion(parte_de_cosas) 
+FROM correlacion 
+WHERE condicion 
+GROUP BY parte_de_cosas 
+ORDER BY una_manera_de_ordenar_cosas
 
-SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY algo ORDER BY algo
 ```
+
+[Ejemplo en la vida real](https://gitlab.indec.gob.ar/proyecto-mandarina/mandarina/issues/506#note_32666)
+
 [Ejemplo de Select algo](https://github.com/hernan-alperin/cursos/wiki/clase-ma-2022-12-06#select-algo)
 
 [Ejemplo de select algo from relacion](https://github.com/hernan-alperin/cursos/wiki/clase-ma-2022-12-06#select-algo-from-relacion) 
@@ -35,32 +40,45 @@ SELECT algo, funcion_de_agregacion(algo) FROM relacion WHERE condicion GROUP BY 
 [Ésto sí, es en la vida real](https://github.com/hernan-alperin/cursos/wiki/clase1-NotasFer#ejemplos-de-expresiones)
 
 
-## Ejemplo como conectar a la base del curso con PSQL
+## Cómo conectar a la base del curso con PSQL
 
-### desde una consola o terminal
+### desde una consola o terminal 
  
 ```
 psql -U edblanco -h 10.70.80.89 geoestadistica_curso4
 ````
 
 Donde el usuario `edblanco` 
-pide al sistema (en una consola o terminal)
+pide al sistema (a través del shell en una consola o terminal)
 conectarse
 a la DB `geoestadistica_curso4`
 servido por el DB server (anfitrión)
-que se encuentra en ip `10.70.80.89`
+que se encuentra en el ip `10.70.80.89`
 
 
-## Guía paso a paso para la conexión desde Qgis a la Base de Datos Espacial del Censo (BD).
+## Guía paso a paso 
+### para la conectarse desde QGIS a la Base de Datos Espacial del Censo
+
 extraído de [Modulo1-Taller-QGIS.docx creado por @vheredia](https://github.com/hernan-alperin/cursos/files/10755980/Modulo1-Taller-QGIS.docx)
 
-En primer lugar se debe tener sesion iniciada VPN con usuario INDEC asignado oportunamente
+En primer lugar se debe tener sesion iniciada VPN con usuario INDEC asignado. 
+El usuario es el del Active Directory, 
+el mismo que el de su mail de indec y de las estaciones de trabajo presenciales,
+con la misma contraseña.
+
 ![image](https://user-images.githubusercontent.com/49166171/219780182-5e47a207-8588-4292-9c3c-b96d75be91fa.png)
 
-
-1. Desde la herramienta QGIS, verificar que la Barra de Herramientas “**Administrar capas**” está cargada por defecto, si no lo estuviera la cargamos desde el Menú “**Ver**” en la parte superior del ámbito de trabajo, seleccionar del listado desplegable  ”**Barra de herramientas**”, y verificamos que este tildada la casilla de verificación de **administrar capas**  
+1. Desde la herramienta QGIS, 
+verificar que la Barra de Herramientas “**Administrar capas**” esté cargada por defecto.
+Si no lo estuviera, 
+la cargamos desde el Menú “**Ver**” en la parte superior del ámbito de trabajo. 
+Seleccionar del listado desplegable  ”**Barra de herramientas**”, 
+y verificar que este tildada la casilla de verificación de **administrar capas**.  
 
 ![image](https://user-images.githubusercontent.com/49166171/219765029-a641d4a2-7fae-475d-8a3f-f11a963ab8bc.png)
+
+<acá tenemos que poner texto>  
+<ver cómo displayea>
 
 ![image](https://user-images.githubusercontent.com/49166171/219765291-e1f49862-dc3c-40d5-937f-b2e7e119c013.png)
 
