@@ -45,8 +45,8 @@ ORDER BY una_manera_de_ordenar_cosas
 ### desde una consola o terminal 
  
 ```
-psql -U edblanco -h 10.70.80.89 geoestadistica_curso4
-````
+psql -U _usuario_ -h 10.70.80.89 geoestadistica_curso4
+```
 
 Donde el usuario `edblanco` 
 pide al sistema (a través del shell en una consola o terminal)
