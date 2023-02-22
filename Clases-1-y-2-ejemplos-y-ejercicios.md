@@ -65,7 +65,6 @@ En primer lugar se debe tener iniciada sesión VPN con usuario INDEC del Active 
 Este es el mismo que el de su mail de indec y de las estaciones de trabajo presenciales,
 con la misma contraseña.
 
-![image](https://user-images.githubusercontent.com/49166171/219780182-5e47a207-8588-4292-9c3c-b96d75be91fa.png)
 ![imagen](https://user-images.githubusercontent.com/49166171/220739612-067849c8-b089-418c-9e28-0a4437b01799.png)
 
 
