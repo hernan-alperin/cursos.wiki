@@ -45,15 +45,15 @@ ORDER BY una_manera_de_ordenar_cosas
 ### desde una consola o terminal 
  
 ```
-psql -U edblanco -h 10.70.80.89 geoestadistica_curso4
+psql -U xxxxxxx -h xxx.xxx.xxx.xx geoestadistica_curso4
 ```
 
-Donde el usuario `edblanco` 
+Donde el usuario `xxxxxxx` 
 pide al sistema (a través del shell en una consola o terminal)
 conectarse
 a la DB `geoestadistica_curso4`
 servido por el DB server (anfitrión)
-que se encuentra en el ip `10.70.80.89`
+que se encuentra en el ip `xxx.xxx.xxx.xx`
 
 
 ## Guía paso a paso 
@@ -66,7 +66,7 @@ Este es el mismo que el de su mail de indec y de las estaciones de trabajo prese
 con la misma contraseña.
 
 ![image](https://user-images.githubusercontent.com/49166171/219780182-5e47a207-8588-4292-9c3c-b96d75be91fa.png)
-![imagen](https://user-images.githubusercontent.com/49166171/220739289-19235a61-b673-4921-9e64-e364862f7e6c.png)
+![imagen](https://user-images.githubusercontent.com/49166171/220739612-067849c8-b089-418c-9e28-0a4437b01799.png)
 
 
 1. Desde la herramienta QGIS, 
