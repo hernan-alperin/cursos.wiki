@@ -60,10 +60,11 @@ Al texto en Markdown puedes añadirle formato como **negrita** o *cursiva* de un
 Y también ***cursiva en negritas***.
 
 
+#### Links en la web para ampliar
 
+* Más en [Markdown.es](https://markdown.es/sintaxis-markdown/) 
 
-[* Más en Markdown.es](https://markdown.es/sintaxis-markdown/) 
-[ Primeros pasos escribiendo y formateando en Github ](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+[Primeros pasos escribiendo y formateando en Github ](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
 
