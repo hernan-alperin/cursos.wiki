@@ -66,6 +66,8 @@ Este es el mismo que el de su mail de indec y de las estaciones de trabajo prese
 con la misma contraseña.
 
 ![image](https://user-images.githubusercontent.com/49166171/219780182-5e47a207-8588-4292-9c3c-b96d75be91fa.png)
+![imagen](https://user-images.githubusercontent.com/49166171/220739289-19235a61-b673-4921-9e64-e364862f7e6c.png)
+
 
 1. Desde la herramienta QGIS, 
 verificamos que la Barra de Herramientas “**Administrar capas**” esté cargada por defecto.
