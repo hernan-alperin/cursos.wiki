@@ -45,15 +45,16 @@ ORDER BY una_manera_de_ordenar_cosas
 ### desde una consola o terminal 
  
 ```
-psql -U xxxxxxx -h xxx.xxx.xxx.xx geoestadistica_curso4
+psql -U usuario -h ip_del_anfitrión base_de_datos
+
 ```
 
-Donde el usuario `xxxxxxx` 
+Donde el usuario `usuario` 
 pide al sistema (a través del shell en una consola o terminal)
 conectarse
-a la DB `geoestadistica_curso4`
+a la DB `base_de_datos`
 servido por el DB server (anfitrión)
-que se encuentra en el ip `xxx.xxx.xxx.xx`
+que se encuentra en el ip `ip_del_anfitrión`
 
 
 ## Guía paso a paso 
