@@ -104,7 +104,7 @@ para crear la nueva conexión.
 Es muy importante saber que cada palabra 
 deberá estar escrita respetando Mayúsculas y minúsculas.
 
-![image](https://user-images.githubusercontent.com/49166171/219767550-70cc7bd5-90bf-469f-82ca-e52f160c6632.png) 
+![imagen](https://user-images.githubusercontent.com/49166171/220740928-085bd33e-28fd-4dde-bf48-ba966c5b9254.png)
 
 
 ![image](https://user-images.githubusercontent.com/49166171/219767597-9bca9e96-9729-4169-abf4-027f9953048d.png)
@@ -134,7 +134,7 @@ luego se verificará la conexión, haciendo clic en el botón “**Probar conexi
 No se guardará el nombre de usuario ni la clave de acceso.**
 
 4. Si la conexión fue exitosa nos aparecerá un mensaje con la frase que muestra la siguiente imagen.
-![image](https://user-images.githubusercontent.com/49166171/219776940-54c5fa0b-950d-40cf-a15c-76bce24ee8dd.png)
+![imagen](https://user-images.githubusercontent.com/49166171/220741350-9a20725c-af62-4cea-9533-131f5a34709d.png)
 
 5. Vamos a verificar a continuación que la Barra de Herramientas “**Base de Datos**” está cargada. 
 Si no estuviera recuerde que desde el Menú “**Ver**” en la parte superior del ámbito de trabajo, 
@@ -150,7 +150,8 @@ como muestra la imagen a continuación, donde podemos visualizar
 todos los esquemas creados para el Censo2022, y 
 dentro de cada uno de ellos sus respectivas tablas y vistas.
 
-![image](https://user-images.githubusercontent.com/49166171/219778134-92ce2eeb-251f-449d-90c1-00cd0dfa4914.png)
+![imagen](https://user-images.githubusercontent.com/49166171/220742524-76790d82-caac-4e5a-9345-ea9a2020f2ef.png)
+
 
 8. en adelante, visualización 
 
